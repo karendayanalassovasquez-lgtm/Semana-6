@@ -1,0 +1,5 @@
+salio el codigo recomendado en la guia de trabajo del modulo 3 - semana6
+{
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
